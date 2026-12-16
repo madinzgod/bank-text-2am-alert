@@ -2,9 +2,9 @@ import os
 
 # 2 A.M. bank text: the account speaks, dry and specific.
 text = (
-    "It's 2 A.M. Balance: $3.17. Purchase: an $899 kayak. You live "
-    "in a studio. I'm not judging - I'm just the account that has "
-    "to store both of you now."
+    "2 A.M. alert: $899 kayak, balance $3.17, home: one studio, "
+    "no river. I'm your account - where exactly am I supposed to "
+    "put this thing?"
 )
 
 assert 1 <= len(text) <= 179, len(text)
